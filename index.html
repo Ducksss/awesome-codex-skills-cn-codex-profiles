@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Codex Skills | 自动化工作流程学习指南</title>
+    <meta name="description"
+        content="Awesome Codex Skills 中文学习指南：精选的实用 Codex 技能列表，用于自动化跨 Codex CLI 和 API 的工作流程。">
+    <meta name="keywords" content="Codex, Skills, 自动化, 工作流程, AI助手, Claude">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Effects -->
+    <div class="bg-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div class="grid-pattern"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">⚡</div>
+                <span class="logo-text">Codex Skills</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#skills">技能分类</a></li>
+                <li><a href="#install">安装指南</a></li>
+                <li><a href="#usage">使用方法</a></li>
+                <li><a href="#create">创建技能</a></li>
+                <li><a href="#contribute">贡献</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="https://github.com/ComposioHQ/awesome-codex-skills" target="_blank" class="github-btn">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-badge">
+            <i class="fas fa-sparkles"></i>
+            <span>精选的实用 Codex 技能列表</span>
+        </div>
+        <h1 class="hero-title">
+            <span class="gradient-text">Awesome Codex Skills</span><br>
+            <span class="highlight">自动化工作流程</span>
+        </h1>
+        <p class="hero-subtitle">
+            用于自动化跨 Codex CLI 和 API 的工作流程。<br>
+            Codex 可以发送电子邮件、创建问题、发布到 Slack，并在 1000+ 应用中执行操作。
+        </p>
+        <div class="hero-cta">
+            <a href="#install" class="btn btn-primary">
+                <i class="fas fa-rocket"></i>
+                <span>立即开始</span>
+            </a>
+            <a href="https://github.com/ComposioHQ/awesome-codex-skills" target="_blank" class="btn btn-secondary">
+                <i class="fab fa-github"></i>
+                <span>查看 GitHub</span>
+            </a>
+        </div>
+        <div class="hero-image-container">
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20dark%20theme%20dashboard%20with%20AI%20skills%20icons%20and%20workflow%20visualization%20with%20purple%20and%20blue%20gradient%20lighting&image_size=landscape_16_9" 
+                 alt="Awesome Codex Skills Dashboard" class="hero-image">
+        </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">精选技能</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">5</div>
+            <div class="stat-label">技能分类</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">1000+</div>
+            <div class="stat-label">支持应用</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">MIT</div>
+            <div class="stat-label">开源协议</div>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-header">
+            <span class="section-badge">技能分类</span>
+            <h2 class="section-title">探索技能</h2>
+            <p class="section-subtitle">
+                浏览我们精选的 Codex 技能分类，找到适合你的工作流程自动化工具。
+            </p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs">
+            <button class="category-tab active" data-category="development">开发与代码工具</button>
+            <button class="category-tab" data-category="productivity">生产力与协作</button>
+            <button class="category-tab" data-category="communication">通信与写作</button>
+            <button class="category-tab" data-category="data">数据与分析</button>
+            <button class="category-tab" data-category="utilities">元工具与实用程序</button>
+        </div>
+
+        <!-- Development Skills -->
+        <div class="skills-content active" id="development">
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <h4>brooks-lint</h4>
+                            
+                        </div>
+                    </div>
+                    <p>基于六本经典工程书籍的 AI 代码审查，提供衰退风险诊断、书籍引用、严重程度标签和四种分析模式。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">代码审查</span>
+                        <span class="skill-tag">架构审计</span>
+                        <span class="skill-tag">技术债务</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-refactor"></i>
+                        <div>
+                            <h4>codebase-migrate</h4>
+                            
+                        </div>
+                    </div>
+                    <p>运行大型代码库迁移和多文件重构，支持可审查的批次处理和 CI 验证。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">代码迁移</span>
+                        <span class="skill-tag">重构</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-search"></i>
+                        <div>
+                            <h4>codebase-recon</h4>
+                            
+                        </div>
+                    </div>
+                    <p>分析 git 历史以了解代码库，识别热点、bug 磁石、关键人员风险、发展势头和高风险文件。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">代码分析</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-list-check"></i>
+                        <div>
+                            <h4>create-plan</h4>
+                            
+                        </div>
+                    </div>
+                    <p>快速为编码任务起草简洁的执行计划。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">计划</span>
+                        <span class="skill-tag">任务管理</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-rocket"></i>
+                        <div>
+                            <h4>deploy-pipeline</h4>
+                            
+                        </div>
+                    </div>
+                    <p>端到端 Stripe → Supabase → Vercel 发布管道，支持验证和回滚。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">部署</span>
+                        <span class="skill-tag">CI/CD</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-bug"></i>
+                        <div>
+                            <h4>gh-fix-ci</h4>
+                            
+                        </div>
+                    </div>
+                    <p>检查失败的 GitHub Actions 检查，总结失败原因并提出修复建议。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">CI修复</span>
+                        <span class="skill-tag">GitHub</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-server"></i>
+                        <div>
+                            <h4>mcp-builder</h4>
+                            
+                        </div>
+                    </div>
+                    <p>使用最佳实践和评估工具构建和评估 MCP 服务器。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">MCP</span>
+                        <span class="skill-tag">服务器</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-wrench"></i>
+                        <div>
+                            <h4>sentry-triage</h4>
+                            
+                        </div>
+                    </div>
+                    <p>通过将堆栈帧映射到本地源代码来诊断 Sentry 问题，无需复制粘贴。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">调试</span>
+                        <span class="skill-tag">Sentry</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Productivity Skills -->
+        <div class="skills-content" id="productivity">
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-plug"></i>
+                        <div>
+                            <h4>connect</h4>
+                            
+                        </div>
+                    </div>
+                    <p>通过 Composio CLI 将 Codex 连接到 1000+ 应用，实现真实操作（Slack、GitHub、Notion 等）。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">集成</span>
+                        <span class="skill-tag">API</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-calendar-check"></i>
+                        <div>
+                            <h4>meeting-notes-and-actions</h4>
+                            
+                        </div>
+                    </div>
+                    <p>将会议记录转换为带有决策和负责人标签的行动项摘要。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">会议</span>
+                        <span class="skill-tag">笔记</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-file-text"></i>
+                        <div>
+                            <h4>notion-knowledge-capture</h4>
+                            
+                        </div>
+                    </div>
+                    <p>将聊天或笔记转换为结构化的 Notion 页面，并进行正确链接。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">Notion</span>
+                        <span class="skill-tag">知识管理</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-ticket-alt"></i>
+                        <div>
+                            <h4>support-ticket-triage</h4>
+                            
+                        </div>
+                    </div>
+                    <p>对客户支持工单进行分类、确定优先级、给出下一步行动和草拟回复。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">客服</span>
+                        <span class="skill-tag">工单</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-folder-open"></i>
+                        <div>
+                            <h4>file-organizer</h4>
+                            
+                        </div>
+                    </div>
+                    <p>组织、重命名和整理文件，保持工作空间整洁。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">文件管理</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-file-export"></i>
+                        <div>
+                            <h4>paperjsx</h4>
+                            
+                        </div>
+                    </div>
+                    <p>从结构化 JSON 生成 PPTX 演示文稿、DOCX 文档、XLSX 电子表格和 PDF 发票/报告/图表。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">文档生成</span>
+                        <span class="skill-tag">报告</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Communication Skills -->
+        <div class="skills-content" id="communication">
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>email-draft-polish</h4>
+                            
+                        </div>
+                    </div>
+                    <p>草拟、重写或精简电子邮件，以适应正确的语气和受众。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">邮件</span>
+                        <span class="skill-tag">写作</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-list-ul"></i>
+                        <div>
+                            <h4>changelog-generator</h4>
+                            
+                        </div>
+                    </div>
+                    <p>从提交记录或摘要创建清晰的变更日志。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">文档</span>
+                        <span class="skill-tag">日志</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-feather-alt"></i>
+                        <div>
+                            <h4>content-research-writer</h4>
+                            
+                        </div>
+                    </div>
+                    <p>研究并撰写带有来源引用的内容。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">内容创作</span>
+                        <span class="skill-tag">研究</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <h4>tailored-resume-generator</h4>
+                            
+                        </div>
+                    </div>
+                    <p>根据职位描述定制简历，突出量化影响。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">简历</span>
+                        <span class="skill-tag">职业</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Data Skills -->
+        <div class="skills-content" id="data">
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-table"></i>
+                        <div>
+                            <h4>spreadsheet-formula-helper</h4>
+                            
+                        </div>
+                    </div>
+                    <p>编写和调试电子表格公式、数据透视表和数组公式。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">Excel</span>
+                        <span class="skill-tag">公式</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-search-dollar"></i>
+                        <div>
+                            <h4>competitive-ads-extractor</h4>
+                            
+                        </div>
+                    </div>
+                    <p>分析竞争对手广告并提取结构化洞察。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">竞品分析</span>
+                        <span class="skill-tag">广告</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-bar-chart"></i>
+                        <div>
+                            <h4>datadog-logs</h4>
+                            
+                        </div>
+                    </div>
+                    <p>通过 Composio CLI 从 shell 过滤 Datadog 日志，支持 JSON 友好输出和摘要工作流。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">日志</span>
+                        <span class="skill-tag">Datadog</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-gem"></i>
+                        <div>
+                            <h4>helium-mcp</h4>
+                            
+                        </div>
+                    </div>
+                    <p>搜索实时新闻并进行偏见评分，获取实时市场数据、ML 期权定价和平衡新闻综合。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">新闻</span>
+                        <span class="skill-tag">数据</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Utilities Skills -->
+        <div class="skills-content" id="utilities">
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-palette"></i>
+                        <div>
+                            <h4>brand-guidelines</h4>
+                            
+                        </div>
+                    </div>
+                    <p>将 OpenAI/Codex 品牌颜色和排版应用于制品。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">品牌</span>
+                        <span class="skill-tag">设计</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-link"></i>
+                        <div>
+                            <h4>agent-deep-links</h4>
+                            
+                        </div>
+                    </div>
+                    <p>为 Codex、Cursor 和 VS Code 构建和验证深度链接，支持 Slack 安全格式和回退指南。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">链接</span>
+                        <span class="skill-tag">集成</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-image"></i>
+                        <div>
+                            <h4>image-enhancer</h4>
+                            
+                        </div>
+                    </div>
+                    <p>使用可配置预设放大和优化图像。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">图片</span>
+                        <span class="skill-tag">增强</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-plus"></i>
+                        <div>
+                            <h4>template-skill</h4>
+                            
+                        </div>
+                    </div>
+                    <p>用于构建新技能的入门模板。</p>
+                    <div class="skill-meta">
+                        <span class="skill-tag">模板</span>
+                        <span class="skill-tag">开发</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Are Codex Skills Section -->
+    <section class="section">
+        <div class="section-header">
+            <span class="section-badge">知识科普</span>
+            <h2 class="section-title">什么是 Codex Skills?</h2>
+        </div>
+        <div class="info-card">
+            <p>Codex skills 是模块化的指令包，告诉 Codex 如何按照你想要的方式执行任务。每个技能都位于自己的文件夹中，包含一个 <code>SKILL.md</code> 文件，其中包含元数据（名称 + 描述）和分步指导。Codex 读取元数据来决定何时触发技能，并仅在触发后才加载主体内容，保持上下文简洁。</p>
+        </div>
+    </section>
+
+    <!-- Installation Section -->
+    <section id="install" class="section">
+        <div class="section-header">
+            <span class="section-badge">快速开始</span>
+            <h2 class="section-title">安装指南</h2>
+            <p class="section-subtitle">选择最适合你的安装方式</p>
+        </div>
+        <div class="install-container">
+            <div class="install-tabs">
+                <button class="install-tab active" data-tab="cli">CLI 安装 (推荐)</button>
+                <button class="install-tab" data-tab="manual">手动安装</button>
+            </div>
+
+            <!-- CLI Installation -->
+            <div class="install-content active" id="cli">
+                <div class="code-block">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="code-dot red"></span>
+                            <span class="code-dot yellow"></span>
+                            <span class="code-dot green"></span>
+                        </div>
+                        <button class="copy-btn" data-code="cli-main">
+                            <i class="fas fa-copy"></i>
+                            <span>复制</span>
+                        </button>
+                    </div>
+                    <div class="code-body">
+                        <pre id="cli-main"><span class="comment"># 克隆仓库</span>
+<span class="command">git clone</span> <span class="value">https://github.com/ComposioHQ/awesome-codex-skills.git</span>
+<span class="command">cd</span> <span class="value">awesome-codex-skills</span>
+
+<span class="comment"># 安装一个或多个技能到 $CODEX_HOME/skills</span>
+<span class="command">python</span> <span class="value">skill-installer/scripts/install-skill-from-github.py</span> <span class="flag">--repo</span> <span class="value">ComposioHQ/awesome-codex-skills</span> <span class="flag">--path</span> <span class="value">meeting-notes-and-actions</span></pre>
+                    </div>
+                </div>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">安装程序会获取技能并将其放置在 <code style="background: rgba(99, 102, 241, 0.1); padding: 0.2rem 0.4rem; border-radius: 4px;">$CODEX_HOME/skills/&lt;skill-name&gt;</code>。重新启动 Codex 以加载新技能。</p>
+            </div>
+
+            <!-- Manual Installation -->
+            <div class="install-content" id="manual">
+                <ol style="color: var(--text-muted); line-height: 2; padding-left: 1.5rem; max-width: 800px; margin: 0 auto;">
+                    <li>将所需的技能文件夹（例如 <code style="background: rgba(99, 102, 241, 0.1); padding: 0.2rem 0.4rem; border-radius: 4px;">./spreadsheet-formula-helper</code>）复制到 <code style="background: rgba(99, 102, 241, 0.1); padding: 0.2rem 0.4rem; border-radius: 4px;">$CODEX_HOME/skills/</code>（默认为 <code style="background: rgba(99, 102, 241, 0.1); padding: 0.2rem 0.4rem; border-radius: 4px;">~/.codex/skills/</code>）。</li>
+                    <li>重新启动 Codex 以加载新的元数据。</li>
+                    <li>在下次会话中，描述任务或提及技能名称；Codex 将根据其 <code style="background: rgba(99, 102, 241, 0.1); padding: 0.2rem 0.4rem; border-radius: 4px;">description</code> 前置元数据触发匹配的技能。</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usage Section -->
+    <section id="usage" class="section">
+        <div class="section-header">
+            <span class="section-badge">使用方法</span>
+            <h2 class="section-title">如何使用技能</h2>
+            <p class="section-subtitle">在 Codex 中使用技能的简单步骤</p>
+        </div>
+        <div class="usage-steps">
+            <div class="usage-step">
+                <div class="step-icon"><i class="fas fa-download"></i></div>
+                <h4>安装技能</h4>
+                <p>使用 CLI 或手动方式将技能安装到 <code>$CODEX_HOME/skills</code> 目录</p>
+            </div>
+            <div class="usage-step">
+                <div class="step-icon"><i class="fas fa-refresh"></i></div>
+                <h4>重启 Codex</h4>
+                <p>安装或更新技能后，重启 Codex 以重新加载元数据</p>
+            </div>
+            <div class="usage-step">
+                <div class="step-icon"><i class="fas fa-comments"></i></div>
+                <h4>自然描述任务</h4>
+                <p>在会话中自然描述任务，Codex 会自动触发匹配的技能</p>
+            </div>
+            <div class="usage-step">
+                <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                <h4>执行任务</h4>
+                <p>Codex 根据技能指令自动执行任务</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Skills Section -->
+    <section id="create" class="section">
+        <div class="section-header">
+            <span class="section-badge">开发指南</span>
+            <h2 class="section-title">创建技能</h2>
+            <p class="section-subtitle">了解如何创建自己的 Codex 技能</p>
+        </div>
+        <div class="create-container">
+            <h3 style="margin-bottom: 1.5rem; color: var(--text-main);">技能布局结构</h3>
+            <div class="code-block">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                    </div>
+                </div>
+                <div class="code-body">
+                    <pre><span class="command">skill-name/</span>
+├── <span class="value">SKILL.md</span>          # 必需：指令 + YAML 前置元数据
+├── <span class="value">scripts/</span>          # 可选：确定性步骤的辅助脚本
+├── <span class="value">references/</span>       # 可选：仅在需要时加载的长篇文档
+└── <span class="value">assets/</span>           # 可选：输出中使用的模板或文件</pre>
+                </div>
+            </div>
+
+            <h3 style="margin: 2rem 0 1.5rem; color: var(--text-main);">SKILL.md 模板</h3>
+            <div class="code-block">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                    </div>
+                    <button class="copy-btn" data-code="skill-template">
+                        <i class="fas fa-copy"></i>
+                        <span>复制</span>
+                    </button>
+                </div>
+                <div class="code-body">
+                    <pre id="skill-template"><span class="comment">---</span>
+<span class="command">name</span>: <span class="value">my-skill-name</span>
+<span class="command">description</span>: <span class="value">What the skill does and when Codex should use it.</span>
+<span class="comment">---</span>
+
+<span class="command">#</span> <span class="value">My Skill Name</span>
+
+<span class="value">Clear instructions and steps for Codex to execute the task.</span></pre>
+                </div>
+            </div>
+
+            <h3 style="margin: 2rem 0 1.5rem; color: var(--text-main);">最佳实践</h3>
+            <ul class="best-practices">
+                <li><i class="fas fa-check"></i> 保持 <code>description</code> 详尽说明触发条件；保持主体专注于执行步骤。</li>
+                <li><i class="fas fa-check"></i> 使用渐进式披露：将详细参考放在 <code>references/</code> 中，仅在需要时从 <code>SKILL.md</code> 引用。</li>
+                <li><i class="fas fa-check"></i> 包含可重复或确定性操作的脚本；说明 Codex 何时应运行它们。</li>
+                <li><i class="fas fa-check"></i> 避免在技能文件夹中添加额外文档（README、changelog）以保持上下文简洁。</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contribute Section -->
+    <section id="contribute" class="section">
+        <div class="section-header">
+            <span class="section-badge">社区</span>
+            <h2 class="section-title">贡献与社区</h2>
+            <p class="section-subtitle">加入我们的社区，一起构建更好的技能库</p>
+        </div>
+        <div class="contribute-grid">
+            <div class="contribute-card">
+                <i class="fab fa-github"></i>
+                <h4>提交 PR</h4>
+                <p>欢迎提交 PR。添加真实、可复用的技能，保持描述准确，并包含所需的脚本或参考资料。</p>
+            </div>
+            <div class="contribute-card">
+                <i class="fab fa-discord"></i>
+                <h4>加入 Discord</h4>
+                <p>加入我们的 Discord 服务器，与其他开发者交流和讨论 Codex 技能。</p>
+                <a href="https://discord.com/invite/composio" target="_blank" class="btn btn-outline">加入 Discord</a>
+            </div>
+            <div class="contribute-card">
+                <i class="fab fa-twitter"></i>
+                <h4>关注更新</h4>
+                <p>在 X (Twitter) 上关注我们，获取新技能和功能的最新更新。</p>
+                <a href="https://twitter.com/composio" target="_blank" class="btn btn-outline">关注 @composio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Awesome Codex Skills</div>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">精选的实用 Codex 技能列表，用于自动化工作流程</p>
+            <div class="footer-links">
+                <a href="https://github.com/ComposioHQ/awesome-codex-skills" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://github.com/ComposioHQ/awesome-codex-skills/blob/main/LICENSE" target="_blank">
+                    MIT License
+                </a>
+            </div>
+            <p class="footer-copy">© 2025 ComposioHQ. 基于 MIT 协议开源。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
