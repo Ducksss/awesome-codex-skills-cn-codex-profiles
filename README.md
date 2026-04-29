@@ -2,7 +2,8 @@
 
 <p align="center">
 <a href="https://dashboard.composio.dev/login?utm_source=Github&utm_medium=Youtube&utm_campaign=2025-11&utm_content=AwesomeCodexSkills">
-  <img width="1280" height="640" alt="Composio banner" src="https://neeko-copilot.bytedance.net/api/text_to_image?prompt=modern%20dark%20theme%20dashboard%20with%20AI%20skills%20icons%20and%20workflow%20visualization%20with%20purple%20and%20blue%20gradient%20lighting&image_size=landscape_16_9">
+
+  <img width="1280" height="640" alt="Composio banner" src="https://github.com/ComposioHQ/awesome-codex-skills/assets/100562292/f75c217a-142f-4607-b39e-ea9d05545f19">
 </a>
 </p>
 
