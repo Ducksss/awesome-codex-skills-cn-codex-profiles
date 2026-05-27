@@ -83,6 +83,7 @@ Codex skills 是模块化的指令包，告诉 Codex 如何按照你想要的方
 - [brooks-lint](https://github.com/hyhmrright/brooks-lint) - 基于六本经典工程书籍的 AI 代码审查，提供衰退风险诊断、书籍引用、严重程度标签和四种分析模式（PR 审查、架构审计、技术债务、测试质量）。安装：`python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo hyhmrright/brooks-lint --path skills/brooks-lint --name brooks-lint`
 - [codebase-migrate/](./codebase-migrate/) - 运行大型代码库迁移和多文件重构，支持可审查的批次处理和 CI 验证。
 - [codebase-recon](https://github.com/yujiachen-y/codebase-recon-skill) - 分析 git 历史以在阅读任何代码之前了解代码库，通过自动缩放分析识别热点、bug 磁石、关键人员风险、发展势头和高风险文件（热点 ∩ bug-magnet）。安装：`python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo yujiachen-y/codebase-recon-skill --path skills/codebase-recon --name codebase-recon`
+- [codex-profiles](https://github.com/Ducksss/codex-profiles) - 使用隔离的 CODEX_HOME 配置文件切换 Codex CLI/Desktop 账户，避免手动复制 `auth.json`，并分离认证、配置、会话、插件和日志状态。
 - [create-plan/](./create-plan/) - 快速为编码任务起草简洁的执行计划。
 - [deploy-pipeline/](./deploy-pipeline/) - 端到端 Stripe → Supabase → Vercel 发布管道，支持验证和回滚。
 - [Emdash Skills](https://github.com/megabytespace/claude-skills) - 14 类自主产品构建操作系统：CF Workers + Hono + Angular + D1 + Stripe。一行提示即可部署 SaaS，包含 94 份参考文档、18 个代理和 Codex 原生 `.agents/skills/` 支持。
